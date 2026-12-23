@@ -26,7 +26,9 @@
 **{{Installer|Télécharger|Utiliser}}** : {{la façon la plus courte de commencer}}. Une idée, un problème ?
 [Ouvrir une demande](https://github.com/astraeos-dev/{{Depot}}/issues/new/choose).
 
-**Projet actif** · un des projets d'Astraeos : [site web](https://astraeos-dev.github.io/personnal-site/#/{{id-site}}) ·
+<a href="https://astraeos-dev.github.io/Gaia/"><img src="assets/brand/astraeos-signature.svg" height="48" alt="Astræos"></a>
+
+**Projet actif** · un des projets d'Astræos : [site web](https://astraeos-dev.github.io/Gaia/#/{{id-site}}) ·
 [{{Projet voisin}}](https://github.com/astraeos-dev/{{Depot-voisin}}) · [{{Projet voisin}}](https://github.com/astraeos-dev/{{Depot-voisin}})
 
 ---
